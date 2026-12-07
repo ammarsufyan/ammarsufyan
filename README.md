@@ -17,7 +17,6 @@ Software Engineer | iOS, Web, AI/ML
 <p>
   <a href="https://ammarsufyan.com/" target="_blank" rel="noopener noreferrer"><img src="./profile/badges/website.svg" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/ammarsufyan/" target="_blank" rel="noopener noreferrer"><img src="./profile/badges/linkedin.svg" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/ammarsufyan/" target="_blank" rel="noopener noreferrer"><img src="./profile/badges/leetcode.svg" alt="LeetCode" /></a>
   <a href="https://ammarsufyan.itch.io/" target="_blank" rel="noopener noreferrer"><img src="./profile/badges/itchio.svg" alt="itch.io" /></a>
 </p>
 
