@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  Software Engineer · iOS · Web · AI/ML
+  Software Engineer | iOS, Web, AI/ML
 </p>
 
 ## Skills
