@@ -1,10 +1,10 @@
-<h1 align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/typing-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/typing.svg" />
     <img src="./profile/typing.svg" width="528" alt="Hi, I'm Ammar Sufyan" />
   </picture>
-</h1>
+</p>
 
 <p align="center">
   Software Engineer | iOS, Web, AI/ML
