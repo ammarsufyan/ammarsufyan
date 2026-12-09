@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="96" viewBox="0 0 528 96" role="img" aria-labelledby="typing-title">
+  <title id="typing-title">Hi, I'm Ammar Sufyan</title>
+  <defs>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e6edf3"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <clipPath id="reveal">
+      <rect x="24" y="0" width="0" height="96">
+        <animate attributeName="width" values="0;0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;360;384;408;432;456;480;480" keyTimes="0;0.0667;0.08;0.0933;0.1067;0.12;0.1333;0.1467;0.16;0.1733;0.1867;0.2;0.2133;0.2267;0.24;0.2533;0.2667;0.28;0.2933;0.3067;0.32;0.3333;1" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="24" y="66" fill="url(#text)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="40" font-weight="600" textLength="480" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal)">Hi, I'm Ammar Sufyan</text>
+  <rect y="32" width="3" height="40" fill="#8b949e">
+    <animate attributeName="x" values="24;24;48;72;96;120;144;168;192;216;240;264;288;312;336;360;384;408;432;456;480;504;504" keyTimes="0;0.0667;0.08;0.0933;0.1067;0.12;0.1333;0.1467;0.16;0.1733;0.1867;0.2;0.2133;0.2267;0.24;0.2533;0.2667;0.28;0.2933;0.3067;0.32;0.3333;1" dur="6s" calcMode="discrete" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
