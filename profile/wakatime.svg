@@ -209,7 +209,7 @@
             data-testid="lang-progress"
             x="430.6829999999999"
             y="0"
-            width="18.507"
+            width="18.460500000000003"
             height="8"
             fill="#858585"
           />
@@ -217,7 +217,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="449.1899999999999"
+            x="449.1434999999999"
             y="0"
             width="16.926000000000002"
             height="8"
@@ -242,7 +242,7 @@
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 99 hrs 5 mins
+        Other - 99 hrs 6 mins
       </text>
     </g>
   
