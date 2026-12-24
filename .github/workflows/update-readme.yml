@@ -48,8 +48,8 @@ jobs:
 
       - name: Commit cards
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Ammar Sufyan"
+          git config user.email "63483228+ammarsufyan@users.noreply.github.com"
           git add profile/*.svg
           git commit -m "⚡ Update README stats cards" || exit 0
           git pull --rebase origin main
