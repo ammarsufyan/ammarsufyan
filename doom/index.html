@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOOM | Ammar Sufyan</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; padding: 16px; display: grid; place-content: center; justify-items: center; gap: 16px; background: #0b0a09; color: #d9d2c5; font: 16px/1.5 system-ui, sans-serif; }
+  /* DOOM's 320x200 frame was drawn for 4:3 screens */
+  canvas { display: block; width: min(960px, 100vw - 32px, (100dvh - 200px) * 4 / 3); min-width: min(320px, 100vw - 32px); aspect-ratio: 4 / 3; background: #000; image-rendering: pixelated; }
+  canvas:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid #ffb000; outline-offset: 2px; }
+  p { margin: 0; max-width: 70ch; text-align: center; }
+  kbd { padding: 1px 6px; border: 1px solid #5b5348; border-radius: 4px; font: inherit; font-size: 14px; }
+  a { color: #ffb000; }
+  footer { font-size: 14px; }
+  #touch { display: none; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; max-width: 420px; }
+  #touch button { min-height: 52px; border: 1px solid #5b5348; border-radius: 6px; background: #1f1b17; color: inherit; font: inherit; touch-action: none; user-select: none; -webkit-user-select: none; }
+  #touch button:active { background: #7a1c10; }
+  @media (pointer: coarse) { #touch { display: grid; } #keys { display: none; } }
+</style>
+</head>
+<body>
+<canvas id="game" width="640" height="400" tabindex="0" role="application" aria-label="DOOM game screen"></canvas>
+<p id="status" role="status">Loading DOOM (4.5 MB)...</p>
+<div id="touch">
+  <button data-key="Escape">Menu</button><button data-key="ArrowUp">Forward</button><button data-key="Enter">Enter</button><button data-key="x">Fire</button>
+  <button data-key="ArrowLeft">Left</button><button data-key="ArrowDown">Back</button><button data-key="ArrowRight">Right</button><button data-key=" ">Use</button>
+</div>
+<p id="keys"><kbd>Enter</kbd> start, <kbd>arrows</kbd> move, <kbd>X</kbd> or <kbd>Ctrl</kbd> fire, <kbd>Space</kbd> open doors, <kbd>Shift</kbd> run, <kbd>,</kbd> <kbd>.</kbd> strafe, <kbd>Esc</kbd> menu</p>
+<footer><p>No sound or saved games. DOOM is by id Software, shareware episode. Engine: <a href="https://github.com/jacobenget/doom.wasm">doom.wasm</a>, <a href="LICENSE">GPL-2.0</a>. <a href="https://github.com/ammarsufyan">Back to GitHub</a></p></footer>
+<script>
+const canvas = document.getElementById("game"), status = document.getElementById("status"), ctx = canvas.getContext("2d");
+let doom, image;
+const log = (ptr, len) => console.log(new TextDecoder().decode(new Uint8Array(doom.memory.buffer, ptr, len)));
+const imports = {
+  loading: {
+    onGameInit(w, h) { canvas.width = w; canvas.height = h; image = ctx.createImageData(w, h); },
+    wadSizes() {}, readWads() {}, // no custom WAD: the built-in shareware episode is used
+  },
+  ui: {
+    drawFrame(ptr) {
+      const src = new Uint8Array(doom.memory.buffer, ptr, image.data.length), out = image.data;
+      for (let i = 0; i < out.length; i += 4) { out[i] = src[i + 2]; out[i + 1] = src[i + 1]; out[i + 2] = src[i]; out[i + 3] = 255; }
+      ctx.putImageData(image, 0, 0);
+    },
+  },
+  runtimeControl: { timeInMilliseconds: () => BigInt(Math.trunc(performance.now())) },
+  console: { onInfoMessage: log, onErrorMessage: log },
+  gameSaving: { sizeOfSaveGame: () => 0, readSaveGame: () => 0, writeSaveGame: () => 0 },
+};
+
+function start(exports) {
+  doom = exports;
+  const keys = {
+    ArrowLeft: "LEFTARROW", ArrowRight: "RIGHTARROW", ArrowUp: "UPARROW", ArrowDown: "DOWNARROW", ",": "STRAFE_L", ".": "STRAFE_R",
+    x: "FIRE", Control: "FIRE", " ": "USE", Shift: "SHIFT", Tab: "TAB", Escape: "ESCAPE", Enter: "ENTER", Backspace: "BACKSPACE", Alt: "ALT",
+  };
+  const held = new Map(); // physical key -> DOOM key, so releases match even if Shift changed the character
+  const press = (id, key) => {
+    const name = keys[key] ?? keys[key.toLowerCase()];
+    const code = name ? doom["KEY_" + name].value : key.length === 1 ? key.toLowerCase().charCodeAt(0) : null;
+    if (code === null) return false;
+    held.set(id, code);
+    doom.reportKeyDown(code);
+    return true;
+  };
+  const release = (id) => { if (held.has(id)) { doom.reportKeyUp(held.get(id)); held.delete(id); } };
+  const releaseAll = () => [...held.keys()].forEach(release);
+
+  canvas.addEventListener("keydown", (e) => {
+    if (e.metaKey || (e.key === "Tab" && e.shiftKey)) return; // leave browser shortcuts and backwards focus alone
+    if (press(e.code, e.key)) e.preventDefault();
+  });
+  canvas.addEventListener("keyup", (e) => release(e.code));
+  canvas.addEventListener("blur", releaseAll);
+  canvas.addEventListener("pointerdown", () => canvas.focus());
+  for (const b of document.querySelectorAll("#touch button")) {
+    b.addEventListener("pointerdown", () => press(b, b.dataset.key));
+    for (const type of ["pointerup", "pointercancel", "pointerleave"]) b.addEventListener(type, () => release(b));
+    b.addEventListener("contextmenu", (e) => e.preventDefault());
+  }
+
+  doom.initGame();
+  setInterval(doom.tickGame, 1000 / 35);
+  status.hidden = true;
+  canvas.focus();
+}
+
+WebAssembly.instantiateStreaming(fetch("doom.wasm"), imports)
+  .then(({ instance }) => start(instance.exports))
+  .catch((error) => { console.error(error); status.textContent = "DOOM could not load. Reload the page or try another browser."; });
+</script>
+</body>
+</html>

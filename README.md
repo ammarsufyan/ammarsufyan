@@ -42,3 +42,10 @@
     <img alt="GitHub contribution snake" src="./profile/snake.svg" />
   </picture>
 </p>
+
+## Play DOOM
+
+<p align="center">
+  <a href="https://ammarsufyan.github.io/ammarsufyan/doom/"><img src="./profile/doom.gif" width="480" alt="DOOM title screen and gameplay. Click to play in your browser." /></a><br />
+  Yes, it runs DOOM. Click the screen to play in your browser.
+</p>
