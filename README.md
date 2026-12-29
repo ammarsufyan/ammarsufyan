@@ -7,20 +7,10 @@
 </p>
 
 <p align="center">
-  Software Engineer | iOS, Web, AI/ML
+  <b>Software Engineer</b><br />
+  I build iOS and web apps, plus AI/ML projects.<br />
+  Based in Indonesia.
 </p>
-
-## Skills
-
-| Category | Stack |
-| --- | --- |
-| **Languages** | ![Swift](./profile/badges/swift.svg) ![Python](./profile/badges/python.svg) ![JavaScript](./profile/badges/javascript.svg) ![TypeScript](./profile/badges/typescript.svg) |
-| **Frameworks & Libraries** | ![SwiftUI](./profile/badges/swiftui.svg) ![SwiftData](./profile/badges/swiftdata.svg) ![UIKit](./profile/badges/uikit.svg) ![Core Data](./profile/badges/core-data.svg) ![TensorFlow](./profile/badges/tensorflow.svg) ![React](./profile/badges/react.svg) |
-| **Databases & Cloud** | ![MySQL](./profile/badges/mysql.svg) ![PostgreSQL](./profile/badges/postgresql.svg) ![Google Cloud](./profile/badges/google-cloud.svg) ![Firebase](./profile/badges/firebase.svg) ![Supabase](./profile/badges/supabase.svg) ![Neon](./profile/badges/neon.svg) |
-| **Tools** | ![Xcode](./profile/badges/xcode.svg) ![Visual Studio Code](./profile/badges/vscode.svg) ![OpenCode](./profile/badges/opencode.svg) ![Antigravity](./profile/badges/antigravity.svg) ![Git](./profile/badges/git.svg) ![GitHub](./profile/badges/github.svg) ![Figma](./profile/badges/figma.svg) ![Jira](./profile/badges/jira.svg) ![Confluence](./profile/badges/confluence.svg) ![Miro](./profile/badges/miro.svg) |
-| **Operating Systems** | ![Windows](./profile/badges/windows.svg) ![Android](./profile/badges/android.svg) ![macOS](./profile/badges/macos.svg) ![iOS](./profile/badges/ios.svg) |
-
-## Find Me
 
 <p align="center">
   <a href="https://ammarsufyan.com/" target="_blank" rel="noopener noreferrer"><img src="./profile/badges/website.svg" alt="Website" /></a>
@@ -28,11 +18,20 @@
   <a href="https://ammarsufyan.itch.io/" target="_blank" rel="noopener noreferrer"><img src="./profile/badges/itchio.svg" alt="itch.io" /></a>
 </p>
 
+## Skills
+
+| Category | Stack |
+| --- | --- |
+| **Languages** | ![Swift](./profile/badges/swift.svg) ![Python](./profile/badges/python.svg) ![JavaScript](./profile/badges/javascript.svg) ![TypeScript](./profile/badges/typescript.svg) ![PHP](./profile/badges/php.svg) ![Kotlin](./profile/badges/kotlin.svg) ![C#](./profile/badges/csharp.svg) |
+| **Frameworks & Libraries** | ![SwiftUI](./profile/badges/swiftui.svg) ![SwiftData](./profile/badges/swiftdata.svg) ![UIKit](./profile/badges/uikit.svg) ![Core Data](./profile/badges/core-data.svg) ![TensorFlow](./profile/badges/tensorflow.svg) ![React](./profile/badges/react.svg) |
+| **Databases & Cloud** | ![MySQL](./profile/badges/mysql.svg) ![PostgreSQL](./profile/badges/postgresql.svg) ![Google Cloud](./profile/badges/google-cloud.svg) ![Firebase](./profile/badges/firebase.svg) ![Supabase](./profile/badges/supabase.svg) ![Neon](./profile/badges/neon.svg) |
+| **Tools** | ![Xcode](./profile/badges/xcode.svg) ![Visual Studio Code](./profile/badges/vscode.svg) ![OpenCode](./profile/badges/opencode.svg) ![Antigravity](./profile/badges/antigravity.svg) ![Figma](./profile/badges/figma.svg) |
+
 ## Statistics
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="Ammar's GitHub Stats" width="49%" valign="top" />
-  <img src="./profile/wakatime.svg" alt="Ammar's WakaTime Stats" width="49%" valign="top" />
+  <img src="./profile/stats.svg" alt="Ammar's GitHub Stats" width="40%" valign="top" />
+  <img src="./profile/wakatime.svg" alt="Ammar's WakaTime Stats" width="58%" valign="top" />
 </p>
 
 <p align="center">

@@ -1,8 +1,8 @@
 
       <svg
-        width="495"
-        height="213"
-        viewBox="0 0 495 213"
+        width="340"
+        height="165"
+        viewBox="0 0 340 165"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 107.90730682269582;
+        stroke-dashoffset: 100.53096491487338;
       }
     }
   
@@ -110,7 +110,7 @@
           rx="4.5"
           height="99%"
           stroke="#e4e2e2"
-          width="494"
+          width="339"
           fill="#ffffff00"
           stroke-opacity="0"
         />
@@ -136,18 +136,7 @@
           transform="translate(0, 55)"
         >
           
-    <g data-testid="rank-circle"
-          transform="translate(418.5, 56.5)">
-        <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
-        <circle class="rank-circle" cx="-10" cy="8" r="40" />
-        <g class="rank-text">
-          
-        <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          B+
-        </text>
-      
-        </g>
-      </g>
+    
     <svg x="0" y="0">
       <g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms" transform="translate(25, 0)">
@@ -164,7 +153,7 @@
         data-testid="stars"
       >30</text>
     </g>
-  </g><g transform="translate(0, 28)">
+  </g><g transform="translate(0, 20)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -179,7 +168,7 @@
         data-testid="commits"
       >1.5k</text>
     </g>
-  </g><g transform="translate(0, 56)">
+  </g><g transform="translate(0, 40)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -194,7 +183,7 @@
         data-testid="prs"
       >111</text>
     </g>
-  </g><g transform="translate(0, 84)">
+  </g><g transform="translate(0, 60)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -209,7 +198,7 @@
         data-testid="issues"
       >5</text>
     </g>
-  </g><g transform="translate(0, 112)">
+  </g><g transform="translate(0, 80)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
