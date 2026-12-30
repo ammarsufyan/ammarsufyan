@@ -129,7 +129,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="183.11700000000002"
+            width="181.1175"
             height="8"
             fill="#F05138"
           />
@@ -137,9 +137,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="183.11700000000002"
+            x="181.1175"
             y="0"
-            width="132.339"
+            width="130.851"
             height="8"
             fill="#3572A5"
           />
@@ -147,9 +147,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="315.456"
+            x="311.9685"
             y="0"
-            width="41.478"
+            width="43.384499999999996"
             height="8"
             fill="#083fa1"
           />
@@ -157,9 +157,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="356.934"
+            x="355.353"
             y="0"
-            width="38.176500000000004"
+            width="37.804500000000004"
             height="8"
             fill="#4F5D95"
           />
@@ -167,9 +167,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="395.1105"
+            x="393.1575"
             y="0"
-            width="36.3165"
+            width="35.8515"
             height="8"
             fill="#e34c26"
           />
@@ -177,11 +177,11 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="431.427"
+            x="429.009"
             y="0"
-            width="34.0845"
+            width="34.6425"
             height="8"
-            fill="#A97BFF"
+            fill="#3178c6"
           />
         
       
@@ -202,7 +202,7 @@
     <g transform="translate(25, 50)">
       <circle cx="5" cy="6" r="5" fill="#083fa1" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Markdown - 36 hrs 43 mins
+        Markdown - 38 hrs 49 mins
       </text>
     </g>
   
@@ -221,9 +221,9 @@
     </g>
   
     <g transform="translate(230, 75)">
-      <circle cx="5" cy="6" r="5" fill="#A97BFF" />
+      <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin - 30 hrs 14 mins
+        TypeScript - 31 hrs 1 min
       </text>
     </g>
   
